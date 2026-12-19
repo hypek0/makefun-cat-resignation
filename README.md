@@ -4,7 +4,7 @@
 
 # Cat Resignation
 
-After 1,214 nights as Bimo's foot-warmer, the cat finally resigns — handing back the 6 a.m. shift and the litter tray like unwanted duties in a formal notice period. The counted nights and specific chores make it feel like a real job the cat has quietly endured for years.
+For 1,214 nights this older cat warmed feet and handled dawn wake-up calls, only to watch a younger arrival claim the coveted lap spot while litter duty and early-morning yowls stayed with the veteran, prompting a formal resignation that claims the chair and ends with a manager's signature.
 
 The punchline lands in the sign-off: the cat was never the employee but "Your manager," and it is leaving with the chair. That reversal turns a cute resignation letter into a reminder of who actually ran the house all along.
 

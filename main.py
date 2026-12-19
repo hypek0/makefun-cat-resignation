@@ -1,7 +1,7 @@
 import os
 
 
-LINE = "Dear Bimo, I resign after 1,214 nights as your foot-warmer. Keep the 6 a.m. shift and litter; I'm taking my chair. — Your manager"
+LINE = "Dear Bimo, after 1,214 nights the kitten was promoted to my lap; I kept litter and 6am yowling. I resign. Chair's mine. — Your manager"
 
 
 def main():
